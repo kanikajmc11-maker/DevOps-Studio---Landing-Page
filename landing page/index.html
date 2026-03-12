@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Studio | Modern Infrastructure</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"> DevOps Studio</span> 
+            </a>
+            <nav class="nav-links" id="navMenu">
+                <a href="#services">Services</a>
+                <a href="#process">Process</a>
+                <a href="#stack">Tech Stack</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Open Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav" id="mobileNav">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <div class="mobile-nav-links">
+            <a href="#services">Services</a>
+            <a href="#process">Process</a>
+            <a href="#stack">Tech Stack</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-pattern"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">Automation First</div>
+                <h1>Build, Deploy, <br><span class="highlight">Scale.</span></h1>
+                <p class="hero-description">
+                    We architect resilient cloud infrastructure and CI/CD pipelines that empower engineering teams to ship faster and safer.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+                    <a href="#services" class="btn btn-ghost">View Services</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="filename">pipeline.yaml</span>
+                    </div>
+                    <div class="window-body">
+                        <pre><code><span class="c">stages:</span>
+  <span class="k">-</span> build
+  <span class="k">-</span> test
+  <span class="k">-</span> deploy
+
+<span class="c">build_job:</span>
+  <span class="k">stage:</span> build
+  <span class="k">script:</span>
+    <span class="k">-</span> docker build -t app .
+    <span class="k">-</span> push to registry
+
+<span class="c">deploy_job:</span>
+  <span class="k">stage:</span> deploy
+  <span class="k">script:</span>
+    <span class="k">-</span> kubectl apply -f k8s/
+</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Expertise</h2>
+                <p>End-to-end solutions for modern infrastructure challenges.</p>
+            </div>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    </div>
+                    <h3>CI/CD Pipelines</h3>
+                    <p>Automated build, test, and deployment workflows using Jenkins, GitLab, or GitHub Actions. Zero-downtime deployments.</p>
+                </article>
+                
+                <article class="service-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h3>Infrastructure as Code</h3>
+                    <p>Manage cloud resources with Terraform and Ansible. Version-controlled, repeatable, and auditable infrastructure.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>Monitoring & Logging</h3>
+                    <p>Full observability stack with Prometheus, Grafana, and ELK. Real-time alerts and centralized logging.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Container Orchestration</h3>
+                    <p>Kubernetes cluster setup, management, and optimization. Secure, scalable, and highly available.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section-gradient">
+        <div class="container">
+            <div class="process-content">
+                <div class="process-text">
+                    <h2>How We Work</h2>
+                    <p class="lead">We don't just build tools; we build capabilities within your team.</p>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="step-number">01</span>
+                            <h4>Discovery</h4>
+                            <p>Analyze current infrastructure, codebase, and deployment friction points.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="step-number">02</span>
+                            <h4>Architecture</h4>
+                            <p>Design a scalable, secure roadmap tailored to your business goals.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="step-number">03</span>
+                            <h4>Implementation</h4>
+                            <p>Iterative development and integration with full documentation.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="step-number">04</span>
+                            <h4>Handover</h4>
+                            <p>Training sessions and runbooks to ensure your team is self-sufficient.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-image">
+                    <div class="stats-card">
+                        <div class="stat-item">
+                            <span class="stat-value">100+</span>
+                            <span class="stat-label">Projects Delivered</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">99.99%</span>
+                            <span class="stat-label">Client Uptime</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">50%</span>
+                            <span class="stat-label">Avg Deploy Time Reduced</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="stack" class="section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>Technology Partners</h2>
+                <p>We work with the best tools in the industry.</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-item">AWS</div>
+                <div class="tech-item">Docker</div>
+                <div class="tech-item">Kubernetes</div>
+                <div class="tech-item">Terraform</div>
+                <div class="tech-item">Jenkins</div>
+                <div class="tech-item">GitHub Actions</div>
+                <div class="tech-item">Ansible</div>
+                <div class="tech-item">Prometheus</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Start Your Transformation</h2>
+                    <p>Ready to modernize your infrastructure? Send us a message and let's discuss your project.</p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <strong>Email:</strong>
+                            <span>hello@devopsstudio.io</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Location:</strong>
+                            <span>San Francisco, CA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contactForm">
+                        <div class="input-group">
+                            <input type="text" id="name" name="name" required placeholder="Name">
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" name="email" required placeholder="Email">
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your needs..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2024 DevOps Studio. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
